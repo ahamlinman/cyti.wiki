@@ -1,4 +1,4 @@
-# What might I use CyTI for?
+### What might I use CyTI for?
 
 The idea of CyTI is that you will be able to use it for just about anything that involves transferring programs or other data between a computer and a TI calculator. Here are a few ideas that I've come up with:
 
