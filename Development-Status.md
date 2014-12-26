@@ -17,4 +17,13 @@ CyTI was on hold for a while, though I started work on it again in December 2014
  - `del calc["list", "TEST"]`
  - `calc.delete("real", "A")`
 
-So far, development and testing have been done exclusively with the TI-84+ Silver Edition.
+The following are some goals for the project (in no particular order):
+
+* Being able to save/load variables to/from files
+* Improved handling of certain types
+ - Primarily complex types, matrices, and "settings" variables like GDBs and Window
+ - Strings (and programs/y-variables by extension) and pictures could possibly be enhanced
+ - Functionality for groups and apps would basically be saving to and loading from files
+* Support for more calculators
+ - So far, development and testing have been done exclusively with the TI-84+ Silver Edition. This does seem to be a popular calculator, but it only scratches the surface of what libti* can handle.
+* Testing and documentation, which are essentially nonexistent at the time of writing
