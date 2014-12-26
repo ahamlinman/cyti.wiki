@@ -1,1 +1,9 @@
-CyTI has been on hold for quite a while. However, I am starting to come back to it as of December 2014. At the moment, a directory listing can be retrieved and variables can be received from the calculator. Additionally, variables can be created and sent to the calculator. Much of this work so far has been with TI-8x real and real list variables. For all other variables, the raw bytes must be worked with directly.
+CyTI was on hold for a while, though I started work on it again in December 2014. The following things are currently possible:
+
+* Connecting to a calculator
+* Retrieving a list of files
+* Retrieving a variable and, for some types, converting it to an appropriate Python type
+* Sending variables and, for some types, converting Python types to TI types
+* Deleting variables
+
+So far, development and testing have been done exclusively with the TI-84+ Silver Edition.
